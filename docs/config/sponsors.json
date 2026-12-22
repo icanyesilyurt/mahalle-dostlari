@@ -1,0 +1,12 @@
+[
+  {
+    "id": "ornek-mama",
+    "brand": "Patilezzet",
+    "sample": true,
+    "color": "#1f7a5c",
+    "ink": "#fff6dc",
+    "line": { "tr": "Bu alan mama markaları içindir. Patilezzet kurgusal bir örnektir.", "en": "This space is for pet food brands. Patilezzet is a fictional sample." },
+    "product": { "name": { "tr": "Patilezzet Tavuklu", "en": "Patilezzet Chicken" }, "portions": 3, "price": 45 },
+    "placements": ["shop", "billboard", "house"]
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "provider": "house",
+  "daily": { "food": 3, "water": 3, "coins": 3, "gem": 1, "vet": 5 },
+  "h5": { "client": "", "test": true },
+  "admob": { "android": "", "ios": "", "test": true }
+}
